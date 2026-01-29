@@ -1,0 +1,6 @@
+{
+  "firestore": {
+    "rules": "firebase init",
+    "indexes": "firestore.indexes.json"
+  }
+}
